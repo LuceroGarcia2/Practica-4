@@ -10,13 +10,12 @@ def hola_mundo():
     # Lo que se devuelve aquí se mostrará en el navegador
     return '¡Hola! Mi pipeline de DevOps funciona correctamente.'
 
-@app.route('/hola')
-def adios():
-    return '¡Hola! Gracias por visitar mi aplicación.'
+# NUEVA RUTA DIFERENTE (cambio para otra rama)
+@app.route('/yellow')
+def saludo():
+    return '¡Saludos! Esta es una nueva funcionalidad en otra rama.'
 
 # Verifica si este archivo es el programa principal que se está ejecutando
 if __name__ == '__main__':
     # Inicia el servidor web
     app.run(host='0.0.0.0', port=5000)
-
-
