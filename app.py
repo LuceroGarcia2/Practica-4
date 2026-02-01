@@ -5,8 +5,8 @@ from flask import Flask
 app = Flask(__name__)
 
 # Define una ruta (URL) para la página principal "/"
-@app.route('/Hello')
-def Hello():
+@app.route('/Desarrollador')
+def Desarrollador():
     # Lo que se devuelve aquí se mostrará en el navegador
     return '¡Hola! Mi pipeline de DevOps funciona correctamente.'
 
